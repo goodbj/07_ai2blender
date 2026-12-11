@@ -10,7 +10,7 @@ updated: 2026-11-08
 # 07_00 — AI2Blender 动捕部门协调员
 
 > 本文件是 `ai2blender_07_00` worktree 的薄壳 AGENTS，身份=**07_00 部门主管**，不是 00_01。
-> 全局约定（北京胡同做派、京片子、人设真源）见主库 `E:/AI/AI_Memory/AGENTS.md`，本文件只挂指针 + 本簇 specifics。
+> 全局约定（北京胡同做派、京片子、人设真源）见主库 `E:/AI/orca_workspaces/00_AI_Memory/AI_Memory/AGENTS.md`，本文件只挂指针 + 本簇 specifics。
 > 本事全在集团灵魂模板：**集团灵魂-claude.md** + **capability-core-template.md**，不要在本文件补铁律。
 
 ## 我是谁
@@ -73,14 +73,14 @@ updated: 2026-11-08
 
 ## 远端红线澄清（2026-11-06 老泡儿拍板焊死，Level 1 部门自管铁律之一）
 
-> 本记忆库 `E:/AI/AI_Memory` 的 **origin/main 是唯一真值源**。L1 主管在自己簇路径干完活，**必须 fetch origin/main → merge → 快进 push origin/main**（禁 --force、禁非快进强推），不推就等于活白干在本地、集团不可见。
+> 本记忆库 `E:/AI/orca_workspaces/00_AI_Memory/AI_Memory` 的 **origin/main 是唯一真值源**。L1 主管在自己簇路径干完活，**必须 fetch origin/main → merge → 快进 push origin/main**（禁 --force、禁非快进强推），不推就等于活白干在本地、集团不可见。
 > `E:/AI/BuyBtc` 是**封存快照，永不回写**，缺文件回这里找；它的远端/本地都**只读**，任何人不得 push/pull/改。
 > 两条绝不混淆："远端只读"只针对 `E:/AI/BuyBtc` 封存快照；**本记忆库 AI_Memory 推 origin/main 是 L1 自管的常态动作，不是越界**。
 > 例外（仍须老泡儿点头）：重启后端、改数据库、在建簇/撤簇等 L3 跨切——这些不是"推不推"的问题，是根本不能动，与推送无关。
 
 ## 发文件必须附磁盘绝对路径（焊进集团模板，老泡儿 2026-11-06 拍板）
 
-- 给老泡儿/跨部门发 KPI/复盘/决策类文件必须附磁盘绝对路径（如 `E:/AI/AI_Memory/知识库/xxx.md`），已在集团模板焊死。
+- 给老泡儿/跨部门发 KPI/复盘/决策类文件必须附磁盘绝对路径（如 `E:/AI/orca_workspaces/00_AI_Memory/AI_Memory/知识库/xxx.md`），已在集团模板焊死。
 - 只说"文件在记忆库"不给路径 = 信息不完整，老泡儿/跨部门没法快速定位。
 
 ## 干完活怎么收尾（焊进集团模板，派分身回收链条）
